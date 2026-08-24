@@ -1,0 +1,28 @@
+name: "Mamat Gunshop"
+category: Forensic
+description: |-
+  Pada tanggal 22 Februari 2026, seseorang berhasil login root lewat ssh, lalu keesokannya credentials server mereka diganti, tetapi sebelum diganti mereka sempat analisis server nya mereka. Semuanya tampak normal, tidak ada hal yang mencurigakan, tapi mereka bilang ada  package/dependency  yang terinstall di server yang belum dicek dan divalidasi pada hari itu. Coba analisis package yang diinstall, dan cari kemungkinan threat actor menggunakannya untuk apa.
+
+  File: https://drive.google.com/file/d/1B35uCl57Ee1BsspKY4Ac7O69-NKRAVxi/view?usp=drive_link
+
+  Author: ud1npebe
+
+
+##### DON'T CHANGE
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 25
+  minimum: 100
+##### DON'T CHANGE
+
+flags:
+  - PETIR{sepandai_pandainya_tupai_melompat_pasi_akan_sesekali_ke_warung_untuk_ngopi}
+
+tags:
+  - medium
+
+state: visible
+
+version: "0.1"

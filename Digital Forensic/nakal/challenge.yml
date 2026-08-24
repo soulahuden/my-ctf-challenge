@@ -1,0 +1,29 @@
+name: "Nakal"
+category: Forensic
+description: |-
+  Baru saja aku selesai membuat website udah ada yang nyerang aja, mana file penting nya dicuri lagi. Emang harus hati-hati nih kalau kuliah di binus jurusan Keamanan Siber. 
+
+  Author: ud1npebe
+
+
+##### DON'T CHANGE
+value: 500
+type: dynamic
+extra:
+  initial: 500
+  decay: 25
+  minimum: 100
+##### DON'T CHANGE
+
+flags:
+  - PETIR{h4yo_s14p4_yg_kemaren_m0kel}
+
+tags:
+  - easy
+
+files: 
+  - dist/chall.zip
+
+state: visible
+
+version: "0.1"
