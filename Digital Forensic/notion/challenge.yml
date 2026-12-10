@@ -1,0 +1,43 @@
+# Do not make the challenge name too long
+name: "Notion"
+category: Forensics
+description: |-
+  Sebuah CTF diadakan, dan terjadi masalah dan drama akibat salah satu peserta melakukan flag sharing. Sang probset menyuruh peserta tersebut untuk klarifikasi melalui Open Ticket (Optick) di discord server kompetisi CTF tersebut. Sang probset sudah memiliki bukti konkret bahwa peserta ini memang melakukan flag sharing. Saat hendak membuat Notion mengenai kecurangan ini, tiba-tiba semua bukti kecurangan hilang dari pc sang probset. 
+
+  Analisa hasil dump dari pc sang probset ini, temukan percakapan tersebut dan coba recover bukti-bukti kecurangannya.
+  
+  Link: https://drive.google.com/file/d/1nnL_oeTg2m41RIn_klbkjfgYP_9e1gIu/view?usp=sharing
+
+  Pass: never_spl1t_th3_differenceeeefa97235r
+
+  Author: ud1npebe
+
+
+####### DON'T CHANGE #######
+value: 500
+type: dynamic
+
+extra:
+    initial: 500
+    decay: 20
+    minimum: 100
+    require_ai_source: false
+    require_solver: true
+####### DON'T CHANGE #######
+
+# connection_info: (none, attachment is linked in the description)
+
+flags:
+  - IFEST26{notion_is_the_best_part_of_the_competition_lollll}
+tags:
+  - Medium
+
+files:
+  - dist/netdump.pcap
+
+
+state: hidden
+
+# Specifies what version of the challenge specification was used.
+# Subject to change until ctfcli v1.0.0
+version: "0.1"

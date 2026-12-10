@@ -6,3 +6,5 @@ Soal dari lomba:
 - PETIR Quals 2026
 - PETIR Internal Comp 2026
 - TECHFEST Final 2026
+- IFEST Unpad Final 2026 
+- National Cyber Week 2026
